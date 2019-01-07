@@ -1,4 +1,4 @@
-#Setup
+# Setup
 Pre-requisits:
 * Python (tested with 3.6)
 * Inkscape (for edition of .svg files and conversion to .png)
