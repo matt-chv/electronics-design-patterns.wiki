@@ -1,4 +1,4 @@
-Welcome to the **Electronic Design Patterns (EDP) ** wiki - A simple [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) for design patterns in electronics.
+Welcome to the **Electronic Design Patterns (EDP)** wiki - A simple [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) for design patterns in electronics.
 
 This wiki is the main source of documentation for **developers**
 
