@@ -17,20 +17,13 @@ some ideas about the functions (independant of topology, continuous or discrete 
        * current to voltage: TransImpedance, ...
        * summary in below table
 
-|input\output | voltage       | current         | time | frequency | digital |
-|-------------|---------------|-----------------|------|-----------|---------|
-| voltage     | buck/boost/...| transconductance| ?    | ?         | ADC     |
-| current     | TIA           | -               | ?    |   ?       | i-ADC   |
-| time        | integrator    | ?               | pulse shrinking/ delay / pulse spreading |   ?       | TDC     |
-| frequency   | F2V           | ?               | ?    | PLL, DLL, ... | FDC     |
-| digital     | DAC           | i-DAC           | PWM? | PWM       | DSP     |
-
-        * voltage convertors (buck, boost, ...)
-        * voltage to frequency
-        * 
-
-
-        
+|input\output        | voltage       | current         | time | frequency | digital |
+|--------------------|---------------|-----------------|------|-----------|---------|
+| voltage            | buck/boost/...| transconductance| ?    | ?         | ADC     |
+| current            | TIA           | -               | ?    |   ?       | i-ADC   |
+| time (edge, pulse) | integrator    | ?               | pulse shrinking/ delay / pulse spreading |   ?       | TDC     |
+| frequency          | F2V           | ?               | ?    | PLL, DLL, ... | FDC     |
+| digital            | DAC           | i-DAC           | PWM? | PWM       | DSP     |
 
 * filters
     * linear: LP / HP / BP ...
