@@ -1,15 +1,21 @@
 # Ideas 
 
-some ideas about the functions (independant of topology, continuous or discrete time, ...)
+some ideas about the functions:
+* either for signal processing or for control
+* either in continuous time (analog) or discrete (digital) and from one another and vice-versa
+* linear or non-linear
 
 
 ## Signal processing
 
-Note on converters vs filters:
+### Notes
+
+converters vs filters:
 * converters seek to maximize energy transfer between input signal and output signal
 * filters seek to remove energy from signal. The energy to be removed is decided at by the designer as `unwanted` under reasons specific to each design (anti-aliasing, noise reduction, x-talk removal, blockers, ...)
 
-* Convertors
+### Convertors
+
     * A2D:
         * voltage to digital (most often simply refered to as `ADC`)
         * current to digital
@@ -19,7 +25,8 @@ Note on converters vs filters:
     * A2A
        * voltage to voltage: buck, boost, sepic, AC/DC, ...
        * current to voltage: TransImpedance, ...
-       * summary in below table
+ 
+overview in below table
 
 |input\output        | voltage       | current         | time | frequency | digital |
 |--------------------|---------------|-----------------|------|-----------|---------|
@@ -29,7 +36,8 @@ Note on converters vs filters:
 | frequency          | F2V           | ?               | ?    | PLL, DLL, ... | FDC     |
 | digital            | DAC           | i-DAC           | PWM? | PWM       | DSP     |
 
-* filters
+### filters
+
     * linear: LP / HP / BP ...
     * non linear:
         * deadband
@@ -38,7 +46,7 @@ Note on converters vs filters:
         * saturation
         * ...
 
-* maths
+### maths
     * abs value
     * sign
     * sqrt
@@ -54,17 +62,20 @@ Note on converters vs filters:
 
 ## Control Processing
 
-* logic
+### logic
+
     * and / or / xor / ...
     * if then else
     
-* events
+### events
+
     * edge triggered
     * flip flop: SR/JK
     * zero cross detect / - to + / + to - or ZCD
     * time delay
     
-* signal routing
+### signal routing
+
     * look-up tables (many to many)
     * DEMUX (1 to many)
     * MUX (many to 1)
