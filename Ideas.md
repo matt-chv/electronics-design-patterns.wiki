@@ -19,7 +19,7 @@ some ideas about the functions (independant of topology, continuous or discrete 
 
 |input\output        | voltage       | current         | time | frequency | digital |
 |--------------------|---------------|-----------------|------|-----------|---------|
-| voltage            | buck/boost/...| transconductance| ?    | ?         | ADC     |
+| voltage            | buck/boost/...| transconductance, V2I| ?    | ?         | ADC     |
 | current            | TIA           | -               | ?    |   ?       | i-ADC   |
 | time (edge, pulse) | integrator    | ?               | pulse shrinking/ delay / pulse spreading |   ?       | TDC, timer     |
 | frequency          | F2V           | ?               | ?    | PLL, DLL, ... | FDC     |
