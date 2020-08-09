@@ -3,7 +3,11 @@
 some ideas about the functions (independant of topology, continuous or discrete time, ...)
 
 
-## Functions
+## Signal processing
+
+Note on converters vs filters:
+* converters seek to maximize energy transfer between input signal and output signal
+* filters seek to remove energy from signal. The energy to be removed is decided at by the designer as `unwanted` under reasons specific to each design (anti-aliasing, noise reduction, x-talk removal, blockers, ...)
 
 * Convertors
     * A2D:
@@ -32,6 +36,23 @@ some ideas about the functions (independant of topology, continuous or discrete 
         * hysteresis
         * rate limiter
         * saturation
+        * ...
+
+* maths
+    * abs value
+    * sign
+    * sqrt
+    * summation
+    * exponential
+    * gain block
+    * log10
+    * min / max
+    * product
+    * greater than / lesser than
+    * derivative
+    * integral
+
+## Control Processing
 
 * logic
     * and / or / xor / ...
@@ -49,16 +70,3 @@ some ideas about the functions (independant of topology, continuous or discrete 
     * MUX (many to 1)
     * switch (1 to 1)
     
-* maths
-    * abs value
-    * sign
-    * sqrt
-    * summation
-    * exponential
-    * gain block
-    * log10
-    * min / max
-    * product
-    * greater than / lesser than
-    * derivative
-    * integral
