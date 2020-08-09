@@ -21,7 +21,7 @@ some ideas about the functions (independant of topology, continuous or discrete 
 |--------------------|---------------|-----------------|------|-----------|---------|
 | voltage            | buck/boost/...| transconductance| ?    | ?         | ADC     |
 | current            | TIA           | -               | ?    |   ?       | i-ADC   |
-| time (edge, pulse) | integrator    | ?               | pulse shrinking/ delay / pulse spreading |   ?       | TDC     |
+| time (edge, pulse) | integrator    | ?               | pulse shrinking/ delay / pulse spreading |   ?       | TDC, timer     |
 | frequency          | F2V           | ?               | ?    | PLL, DLL, ... | FDC     |
 | digital            | DAC           | i-DAC           | PWM? | PWM       | DSP     |
 
