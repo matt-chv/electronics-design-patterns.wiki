@@ -81,3 +81,24 @@ overview in below table
     * MUX (many to 1)
     * switch (1 to 1)
     
+## Conversion to electricity
+
+| Energy   | Effect          | Device  |
+|----------|-----------------|---------|
+| Thermic  | Seebeck effect  | type-K  |
+| Thermic  | Seebeck effect  | TEG     |
+| Thermic  | Peltier effect  |         |
+| Thermic  | Thomson effect  |         |
+| Light    | Photovoltaic    | c-Si    |
+| Light    | Photovoltaic    | a-Si    |
+| Light    | Photovoltaic    | OPV     |
+| Light    | Photovoltaic    | DSSC    |
+| Chemical | Battery         | Li-ion  |
+| Chemical | Battery         | NiMH    |
+| Chemical | Battery         | NiCd    |
+| Chemical | Battery         | NiCd    |
+| Chemical | Battery         | Fuel cell    |
+| Chemical | Photo-electrode | pH      |
+| Chemical | Photo-electrode | oRP     |
+| Thermal  | Pyro-electric   |         |
+|          | Tribo-electric  |         |
