@@ -93,12 +93,32 @@ overview in below table
 | Light    | Photovoltaic    | a-Si    |
 | Light    | Photovoltaic    | OPV     |
 | Light    | Photovoltaic    | DSSC    |
-| Chemical | Battery         | Li-ion  |
-| Chemical | Battery         | NiMH    |
-| Chemical | Battery         | NiCd    |
-| Chemical | Battery         | NiCd    |
-| Chemical | Battery         | Fuel cell    |
-| Chemical | Photo-electrode | pH      |
-| Chemical | Photo-electrode | oRP     |
-| Thermal  | Pyro-electric   |         |
-|          | Tribo-electric  |         |
+| Light    | Photoelectric    | LED     |
+| Light    | Photoelectric    | laser   |
+| Light    | Photoelectric    | photodiode   |
+| Light    | Photoelectric    | gas discharge   |
+| Chemical | Battery          | Li-ion  |
+| Chemical | Battery          | NiMH    |
+| Chemical | Battery          | NiCd    |
+| Chemical | Battery          | NiCd    |
+| Chemical | Battery          | Fuel cell    |
+| Chemical | Photo-electrode  | pH      |
+| Chemical | Photo-electrode  | oRP     |
+| Chemical | electro-chemical  | 3 lead cell     |
+| Chemical | electro-chemical  | 2 lead cell     |
+| Thermal  | Pyro-electric    |         |
+|          | Tribo-electric   |            |
+| Cinetic  | piezo-electric   | microphone |
+| Cinetic  | piezo-electric   | buzzer     |
+| Cinetic  | ?                | dynamo     |
+| Magnetic | ?                | hall     |
+| Electro-Magnetic | ?        | antenna  |
+
+## Resistance dependant
+
+* Light
+* Strain
+
+## Capacitance dependant
+
+*MOXFET
