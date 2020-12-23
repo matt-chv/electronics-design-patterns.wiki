@@ -28,13 +28,13 @@ converters vs filters:
  
 overview in below table
 
-|input\output        | voltage          | current              | delta time                  | frequency      | digital        |
-|--------------------|------------------|----------------------|-----------------------------|----------------|----------------|
-| voltage            | DCDC, DCAC, ACDC | transconductance, V2I| VTC                         | V2F            | ADC            |
-| current            | TIA              | current mirror       | ?                           |   ?            | i-ADC          |
-| delta time         | integrator       | ?                    | pulse shrink/spread,  delay |   ?            | TDC, timer     |
-| frequency          | F2V              | ?                    | ?                           | PLL, DLL, ...  | FDC            |
-| digital            | DAC              | i-DAC                | PWM?                        | PWM            | DSP            |
+|input\output        | voltage          | current              | delta time                  | frequency      | digital        | Resistance |
+|--------------------|------------------|----------------------|-----------------------------|----------------|----------------|------------|
+| voltage            | DCDC, DCAC, ACDC | transconductance, V2I| VTC                         | V2F            | ADC            |            |
+| current            | TIA              | current mirror       | ?                           |   ?            | i-ADC          |            |
+| delta time         | integrator       | ?                    | pulse shrink/spread,  delay |   ?            | TDC, timer     |            |
+| frequency          | F2V              | ?                    | ?                           | PLL, DLL, ...  | FDC            |            |
+| digital            | DAC              | i-DAC                | PWM?                        | PWM            | DSP            |  dig-pot   |
 
 ### filters
 
