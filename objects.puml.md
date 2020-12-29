@@ -1,26 +1,30 @@
 @startuml
-object sch
-object bin
+map sch {
+CAD => Kicad
+}
+map sch2img {
+plotkicadsch => svg
+Inkscape => png
+}
 diamond dia1
-object img
+map img {
+svg => web
+png => pdf
+}
 diamond dia2
 object web
 object pdf
 object txt
 
 sch  --> dia1
-bin  --> dia1
+sch2img  --> dia1
 dia1 --> img
 img --> dia2
 txt --> dia2
 dia2 --> web
 dia2 --> pdf
 
-sch : name = "kicad"
-img : name = "svg & png"
 txt : name = "jekyll .md"
-bin : png = "inkscape"
-bin : svg = "plotkicadsch"
 web : post = "jekyll"
 pdf : card = "48 cards"
 pdf : poster = "1 poster"
