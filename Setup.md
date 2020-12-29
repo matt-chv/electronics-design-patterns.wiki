@@ -1,5 +1,13 @@
 # Setup
-Pre-requisits:
+
+## Dependancies
+
+### v0.3 release
+
+* Kicad (for edition of .sch files) - tested with x.x.x
 * Python (tested with 3.6)
+* plotkicadsch (for conversion of .sch to .svg)
 * Inkscape (for edition of .svg files and conversion to .png)
-* Eagle (for edition of .sch files and conversion to .png) - tested with 9.2.2
+* Jekyll for rendering of blog posts
+* Mathjax for rendering of latex equation in Jekyll posts
+
