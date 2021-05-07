@@ -58,7 +58,7 @@ overview in below table
     * exponential
     * gain block
     * log10
-    * min / max
+    * min / max 
     * product
     * greater than / lesser than
     * derivative
@@ -69,6 +69,7 @@ overview in below table
 ### logic
 
     * and / or / xor / ...
+        * [fuzzy logic Zadeh operator](https://en.m.wikipedia.org/wiki/Fuzzy_logic#Fuzzy_logic_operators) `AND(X,Y)` == MIN, `OR`== MAX; `NOT(X)` == 1-X
     * if then else
     
 ### events
