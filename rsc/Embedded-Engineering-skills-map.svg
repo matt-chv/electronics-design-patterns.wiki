@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <style>
+    .title { font: bold 30px sans-serif; fill:#b33; text-anchor:middle; }
+    .section { font: bold 16px sans-serif; fill:#333; }
+    .section_o { font: bold 16px sans-serif; fill:#333; }
+    .section_e { font: bold 16px sans-serif; fill:#555; }
+    .item { font: 12px sans-serif; fill:#000; }
+    .req1 { fill:#ffeb3b; stroke:#333; stroke-width:2; }
+    .rec2 { fill:#f2d0b2; stroke:#333; stroke-width:1.5; }
+    .rec2a { fill:#f2f0b2; stroke:#333; stroke-width:1.5; }
+    .poss { fill:#eeeeee; stroke:#333; stroke-width:1.2; }
+    .box { rx:6; ry:6; }
+  </style>
+
+  <!-- Title -->
+  <text x="600" y="40" class="title">EMBEDDED SYSTEMS ENGINEERING Skills (Simplified map)</text>
+
+  <!-- Left: SOFTWARE block -->
+  <rect x="50" y="70" width="800" height="1000" fill="none" stroke="#86c0d6" stroke-width="6" rx="18" ry="18"/>
+  <text x="210" y="110" class="section">SOFTWARE</text>
+
+  <!-- Right: HARDWARE column -->
+  <rect x="400" y="70" width="800" height="1000" fill="none" stroke="#f2b678" stroke-width="6" rx="18" ry="18"/>
+  <text x="990" y="110" class="section">HARDWARE</text>
+
+  <!-- Center: INTERFACES & PROTOCOLS block -->
+  <rect x="450" y="90" width="350" height="950" fill="none" stroke="#f0c26b" stroke-width="6" rx="18" ry="18"/>
+  <text x="500" y="110" class="section">INTERFACES and PROTOCOLS</text>
+
+
+  <!-- Programming Fundamentals box -->
+  <rect class="req1 box" x="60" y="140" width="300" height="120"/>
+  <text x="210" y="170" class="section" text-anchor="middle">Programming Fundamentals</text>
+  <text x="210" y="190" class="item" text-anchor="middle">Data Structures</text>
+  <text x="210" y="210" class="item" text-anchor="middle">Design Patterns</text>
+  <text x="210" y="230" class="item" text-anchor="middle">State Machines / Memory Management</text>
+
+  <!-- Programming Languages small boxes -->
+  <rect class="rec2 box" x="60" y="270" width="300" height="100"/>
+  <text x="100" y="290" class="section_e">Programming Languages</text>
+  <text x="90" y="319" class="item" text-anchor="middle">C/C++</text>
+  <text x="260" y="319" class="item" text-anchor="middle">Python</text>
+  <text x="110" y="359" class="item" text-anchor="middle">Assembly</text>
+
+  <!-- Operating Systems box -->
+  <rect class="rec2a box" x="60" y="390" width="300" height="160"/>
+  <text x="210" y="410" class="section_e" text-anchor="middle">Operating Systems</text>
+  <text x="80" y="435" class="item">Embedded Linux</text>
+  <text x="80" y="455" class="item">Linux Kernel / Device Drivers</text>
+  <text x="80" y="475" class="item">RTOS (FreeRTOS, Zephyr)</text>
+  <text x="80" y="495" class="item">Bootloaders / Yocto</text>
+
+  <!-- SDLC / Tools -->
+  <rect class="poss box" x="60" y="570" width="300" height="140"/>
+  <text x="210" y="590" class="section" text-anchor="middle">Tools and Process</text>
+  <text x="80" y="615" class="item">Version Control: Git / SVN</text>
+  <text x="80" y="635" class="item">Build: Make / CMake / Compilers (GCC)</text>
+
+
+  <!-- Microcontrollers / GPIO box -->
+  <rect class="req1 box" x="460" y="140" width="320" height="160"/>
+  <text x="600" y="165" class="section" text-anchor="middle">Microcontrollers / Peripherals</text>
+  <text x="520" y="200" class="item">Bootloader</text>
+  <text x="520" y="225" class="item">GPIO / ADC / DAC / PWM</text>
+  <text x="520" y="250" class="item">Timers / Counters / Watchdog / Interrupts</text>
+  <text x="520" y="275" class="item">DMA / Clock / Power Management</text>
+
+  <!-- Interfaces: Basic -->
+  <rect class="rec2 box" x="460" y="320" width="100" height="150"/>
+  <text x="515" y="350" class="section" text-anchor="middle">Basic</text>
+  <text x="515" y="375" class="item" text-anchor="middle">UART</text>
+  <text x="515" y="395" class="item" text-anchor="middle">I2C / SPI</text>
+
+  <!-- Interfaces: High-Speed -->
+  <rect class="poss box" x="610" y="320" width="150" height="150"/>
+  <text x="685" y="350" class="section" text-anchor="middle">High-Speed</text>
+  <text x="685" y="375" class="item" text-anchor="middle">Ethernet / USB</text>
+  <text x="685" y="400" class="item" text-anchor="middle">PCIe</text>
+  <text x="685" y="425" class="item" text-anchor="middle">TCP / UDP</text>
+
+  <!-- Wireless & Industrial -->
+  <rect class="poss box" x="460" y="500" width="320" height="90"/>
+  <text x="600" y="515" class="section" text-anchor="middle">Wireless / Industrial / Network</text>
+  <text x="520" y="545" class="item">Bluetooth / Wi-Fi / LoRa / Zigbee / Thread</text>
+  <text x="520" y="565" class="item">MQTT / CoAP / TCP/IP / UDP</text>
+  <text x="520" y="585" class="item">CAN / Modbus / EtherCAT / Cellular (LTE/5G)</text>
+  
+  <!-- Automotive -->
+  <rect class="poss box" x="460" y="600" width="320" height="100"/>
+  <text x="600" y="615" class="section" text-anchor="middle">Automotive</text>
+  <text x="520" y="650" class="item">CAN / LIN</text>
+  <text x="520" y="675" class="item">MOST / FlexRay</text>
+  
+  <!-- Sensors Actuators -->
+  <rect x="60"  y="750" width="1000" height="100" class="rec2 box"/>
+  <text x="600" y="765" class="section" text-anchor="middle">Sensors and Actuators</text>
+  
+  <text x="520"  y="780" class="item">Control Theory</text>
+  <text x="520"  y="795" class="item">Linearisation</text>
+  <text x="520"  y="810" class="item">Look-up tables/Calibration values</text>
+  <text x="520"  y="825" class="item">Algorithms (functional/procedural)</text>
+
+
+  <text x="920" y="780" class="item">Motors: BDC, BLDC, Stepper, ...</text>
+  <text x="920" y="795" class="item">LED, Relays, ...</text>
+  <text x="920" y="810" class="item">Current Sense, Hall Sensors</text>
+  <text x="920" y="825" class="item">Temp sensors, light sensors</text>
+
+  <!-- Debug Skills -->
+  <rect x="60"  y="900" width="1000" height="100" class="rec2 box" />
+  <text x="600" y="915" class="section" text-anchor="middle">Test/Verification and Debug Skills</text>
+  
+  <text x="80"  y="930" class="item">Testing: TDD, CI/CD</text>
+  <text x="520" y="930" class="item"> HIL, SIL </text>
+  <text x="920" y="930" class="item"> test points, test ports </text>
+  
+  <text x="80"  y="945" class="item">IDE debug tools, git bisect</text>
+  <text x="520" y="945" class="item">HW vs SW breakpoint</text>
+  <text x="920" y="945" class="item">JTAG/ TAP port</text>
+  
+  <text x="80"  y="960" class="item">logs/ binary traces</text>
+  <text x="520" y="960" class="item">print statements</text>
+  <text x="920" y="960" class="item">GPIO toggle</text>
+ 
+
+
+  <!-- Electronics fundamentals -->
+  <rect class="req1 box" x="875" y="140" width="300" height="160"/>
+  <text x="990" y="160" class="section" text-anchor="middle">Electronics</text>
+  <text x="900" y="180" class="item">Basic Math and Calculus </text>
+  <text x="900" y="200" class="item">Principles of Electric/Electronics Circuits</text>
+  <text x="900" y="220" class="item">(Control Theory, Signal Processing, ...)</text>
+  <text x="900" y="240" class="item">Digital Design / Computer Architecture</text>
+  <text x="900" y="260" class="item">PCB Design: CAD (Altium, KiCad)</text>
+  <text x="900" y="275" class="item">Analog Simulations: SPICE, ...</text>
+  <text x="900" y="290" class="item">RF: Antennas, waveguides, ...</text>
+
+  <!-- DEBUG : HW Test Equipment -->
+  <rect x="875" y="975" width="300" height="70" class="poss box" />
+  <text x="990" y="990" class="section" text-anchor="middle">Using Test Equipment</text>
+  <text x="900" y="1000" class="item">Programmable power supply</text>
+  <text x="900" y="1015" class="item">Multimeter / Oscilloscope</text>
+  <text x="900" y="1030" class="item">Logic / Protocol Analyzer</text>
+  
+  <!-- Prototyping -->
+  <rect class="poss box" x="875" y="450" width="300" height="120"/>
+  <text x="990" y="480" class="section" text-anchor="middle">Prototyping Skills</text>
+  <text x="900" y="510" class="item">Breadboarding/ Wire strapping</text>
+  <text x="900" y="530" class="item">Soldering: BGA, QFN, SMD, THC</text>
+  <text x="900" y="550" class="item">mechanical compliance and clearance </text>
+
+
+  <!-- FPGA -->
+  <rect class="poss box" x="875" y="590" width="300" height="50"/>
+  <text x="990" y="625" class="item" text-anchor="middle">FPGA Development</text>
+
+  <!-- Soft Skills box Y=1000 -->
+  <rect x="700" y="1050" width="380" height="100" fill="none" stroke="#2fbf7f" stroke-width="6" rx="12" ry="12"/>
+  <rect x="720" y="1070" width="340" height="70" class="req1 box" />
+  <text x="890" y="1070" class="section">SOFT SKILLS</text>
+  <text x="890" y="1085" class="item" text-anchor="middle">Communication Skills</text>
+  <text x="890" y="1100" class="item" text-anchor="middle">Problem-Solving and Critical Thinking</text>
+  <text x="890" y="1115" class="item" text-anchor="middle">Teamwork / Time Management</text>
+  <text x="890" y="1130" class="item" text-anchor="middle">Adaptability and Patience</text>
+
+  <!-- System Skills box -->
+  <rect x="100" y="1050" width="380" height="100" fill="none" stroke="#2fbf7f" stroke-width="6" rx="12" ry="12"/>
+  <rect x="120" y="1070" width="340" height="70" class="req1 box" />
+  <text x="250" y="1070" class="section">SYSTEM SKILLS</text>
+  <text x="290" y="1085" class="item" text-anchor="middle">Product Standards (IEC, ISO, ...)</text>
+  <text x="290" y="1100" class="item" text-anchor="middle">Demo Setup (GUI, PC HTML/ QT, ...)</text>
+  <text x="290" y="1115" class="item" text-anchor="middle">Security (Root of trust, ...)</text>
+  <text x="290" y="1130" class="item" text-anchor="middle">Certifications Standards (EMI/EMC, FuSa, CySec, ...)</text>
+
+  <!-- Footer / credits -->
+  <text x="600" y="1200" class="item" text-anchor="middle">EMBEDDED SYSTEMS ENGINEERING Skills (c) 2025 EDP - Electronic Design Patterns</text>
+</svg>
