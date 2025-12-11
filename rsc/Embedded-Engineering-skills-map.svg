@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1200 1200">
   <style>
     .title { font: bold 30px sans-serif; fill:#b33; text-anchor:middle; }
     .section { font: bold 16px sans-serif; fill:#333; }
@@ -36,64 +36,77 @@
   <text x="210" y="210" class="item" text-anchor="middle">Design Patterns</text>
   <text x="210" y="230" class="item" text-anchor="middle">State Machines / Memory Management</text>
 
-  <!-- Programming Languages small boxes -->
-  <rect class="rec2 box" x="60" y="270" width="300" height="100"/>
-  <text x="100" y="290" class="section_e">Programming Languages</text>
-  <text x="90" y="319" class="item" text-anchor="middle">C/C++</text>
-  <text x="260" y="319" class="item" text-anchor="middle">Python</text>
-  <text x="110" y="359" class="item" text-anchor="middle">Assembly</text>
+  <!-- ## Programming Languages and Tools -->
+  <rect x="60" y="300" width="1000" height="100" class="rec2 box" />
+  <text x="600" y="315" class="section_e">Programming Languages and Tools</text>
 
-  <!-- Operating Systems box -->
-  <rect class="rec2a box" x="60" y="390" width="300" height="160"/>
-  <text x="210" y="410" class="section_e" text-anchor="middle">Operating Systems</text>
-  <text x="80" y="435" class="item">Embedded Linux</text>
-  <text x="80" y="455" class="item">Linux Kernel / Device Drivers</text>
-  <text x="80" y="475" class="item">RTOS (FreeRTOS, Zephyr)</text>
-  <text x="80" y="495" class="item">Bootloaders / Yocto</text>
+  <!-- ### CS languages and tools -->
+  <rect x="60" y="325" width="300" height="80" class="rec2 box" />
+  <text x="210" y="340" class="section_e">Computer Science</text>
+  <text x="80" y="355" class="item" >Assembly, C/C++, Python</text>
+  <text x="80" y="370" class="item" >Git / SVN</text>
+  <text x="80" y="385" class="item" >GCC, Make</text>
+  <text x="80" y="400" class="item" >Visual Studio, Eclipse</text>  
+  <!-- ### PINMUX -->
+  <rect x="460" y="325" width="320" height="80" class="rec2 box" />
+  <text x="610" y="340" class="section" text-anchor="middle"> </text>
+  <text x="480" y="355" class="item">Pinmux configuration</text>
+  <text x="480" y="370" class="item">SoC variants defines and config (memory, ...)</text>
 
-  <!-- SDLC / Tools -->
-  <rect class="poss box" x="60" y="570" width="300" height="140"/>
-  <text x="210" y="590" class="section" text-anchor="middle">Tools and Process</text>
-  <text x="80" y="615" class="item">Version Control: Git / SVN</text>
-  <text x="80" y="635" class="item">Build: Make / CMake / Compilers (GCC)</text>
+  <!-- ### PCB languages and tools -->
+  <rect x="860" y="325" width="320" height="80" class="rec2 box" />
+  <text x="1000" y="340" class="section" text-anchor="middle"> </text>
+  <text x="920" y="355" class="item">SPICE, xHDL</text>
+  <text x="920" y="370" class="item">PCB Design: KiCAD, Altium, ...</text>
+  <text x="920" y="385" class="item">PCB Fabrication: Gerber, Drills, ...</text>
+  <text x="920" y="400" class="item">PCB Modelling: Thermal, Signal Integrity, ...</text>
+  <text x="920" y="415" class="item">Sourcing: dual sources, dual footprints, BoM management</text>
 
 
-  <!-- Microcontrollers / GPIO box -->
-  <rect class="req1 box" x="460" y="140" width="320" height="160"/>
-  <text x="600" y="165" class="section" text-anchor="middle">Microcontrollers / Peripherals</text>
-  <text x="520" y="200" class="item">Bootloader</text>
-  <text x="520" y="225" class="item">GPIO / ADC / DAC / PWM</text>
-  <text x="520" y="250" class="item">Timers / Counters / Watchdog / Interrupts</text>
-  <text x="520" y="275" class="item">DMA / Clock / Power Management</text>
-
-  <!-- Interfaces: Basic -->
-  <rect class="rec2 box" x="460" y="320" width="100" height="150"/>
-  <text x="515" y="350" class="section" text-anchor="middle">Basic</text>
-  <text x="515" y="375" class="item" text-anchor="middle">UART</text>
-  <text x="515" y="395" class="item" text-anchor="middle">I2C / SPI</text>
-
-  <!-- Interfaces: High-Speed -->
-  <rect class="poss box" x="610" y="320" width="150" height="150"/>
-  <text x="685" y="350" class="section" text-anchor="middle">High-Speed</text>
-  <text x="685" y="375" class="item" text-anchor="middle">Ethernet / USB</text>
-  <text x="685" y="400" class="item" text-anchor="middle">PCIe</text>
-  <text x="685" y="425" class="item" text-anchor="middle">TCP / UDP</text>
-
-  <!-- Wireless & Industrial -->
-  <rect class="poss box" x="460" y="500" width="320" height="90"/>
-  <text x="600" y="515" class="section" text-anchor="middle">Wireless / Industrial / Network</text>
-  <text x="520" y="545" class="item">Bluetooth / Wi-Fi / LoRa / Zigbee / Thread</text>
-  <text x="520" y="565" class="item">MQTT / CoAP / TCP/IP / UDP</text>
-  <text x="520" y="585" class="item">CAN / Modbus / EtherCAT / Cellular (LTE/5G)</text>
+  <!-- ## Operating Systems // MCU and peripherals // PCB components -->
+  <rect x="60" y="450" width="1000" height="120" class="rec2a box" />
+  <text x="600" y="465" class="section_e" text-anchor="middle">OS, BSP, drivers</text>
   
-  <!-- Automotive -->
-  <rect class="poss box" x="460" y="600" width="320" height="100"/>
-  <text x="600" y="615" class="section" text-anchor="middle">Automotive</text>
-  <text x="520" y="650" class="item">CAN / LIN</text>
-  <text x="520" y="675" class="item">MOST / FlexRay</text>
+  <!-- ### OS -->
+  <rect x="60"  y="470" width="300" height="100" class="rec2a box" />
+  <text x="210" y="480" class="section_e" text-anchor="middle">Operating Systems</text>
+  <text x="80"  y="495" class="item">baremetal / RTOS / Embedded Linux</text>
+  <text x="80"  y="520" class="item">Linux Kernel / Device Drivers</text>
+  <text x="80"  y="535" class="item">libc/ memory initalisation</text>
+  <text x="80"  y="550" class="item">Bootloaders / Yocto</text>
+
+  <!-- ### Microcontrollers / GPIO box -->
+  <rect x="460" y="470" width="320" height="100" class="rec2a box" />
+  <text x="600" y="480" class="section" text-anchor="middle">Microcontrollers / Peripherals</text>
+  <text x="520" y="495" class="item">Bootloader</text>
+  <text x="520" y="520" class="item">GPIO / ADC / DAC / PWM</text>
+  <text x="520" y="535" class="item">Timers / Counters / Watchdog / Interrupts</text>
+  <text x="520" y="550" class="item">DMA / Clock / Power Management</text>
   
+  <!-- ### Rest of board -->
+  <rect x="860"  y="470" width="320" height="100" class="rec2a box" />
+  <text x="1000" y="480" class="section" text-anchor="middle">Rest of board</text>
+  <text x="920"  y="495" class="item">Power Management and protections (PMIC, OVP, UVLO, BMS, ...)</text>
+  <text x="920"  y="520" class="item">Signal Chain (DAC, ADC, signal switches)</text>
+  <text x="920"  y="535" class="item">HMI, touchscreen, GPIO extender, ...</text>
+  <text x="920"  y="550" class="item">transceivers</text>
+
+
+  <!-- Wireless interfacs -->
+  <rect x="60" y="650" width="1000" height="30" class="poss box"/>
+  <text x="600" y="665" class="section" text-anchor="middle">Wireless interfaces</text>
+  <text x="600" y="680" class="item" text-anchor="middle">BT/BLE, WiFi, Sub 1GHz, Cellular (LTE, 5G, ...)</text>
+
+
+  <!-- Wired & Industrial -->
+  <rect x="100" y="700" width="1000" height="50" class="poss box" />
+  <text x="600" y="715" class="section" text-anchor="middle">Wired interfaces</text>
+  <text x="60" y="730" class="item">Modbus / EtherCAT/...</text>
+  <text x="520" y="730" class="item">RS485, Ethernet, MOST, FlexRay</text>
+  <text x="920" y="730" class="item">I2C, SPI, CAN, UART, LIN</text>
+    
   <!-- Sensors Actuators -->
-  <rect x="60"  y="750" width="1000" height="100" class="rec2 box"/>
+  <rect x="100"  y="750" width="1000" height="100" class="rec2 box"/>
   <text x="600" y="765" class="section" text-anchor="middle">Sensors and Actuators</text>
   
   <text x="520"  y="780" class="item">Control Theory</text>
@@ -126,15 +139,11 @@
 
 
   <!-- Electronics fundamentals -->
-  <rect class="req1 box" x="875" y="140" width="300" height="160"/>
+  <rect class="req1 box" x="875" y="140" width="300" height="100"/>
   <text x="990" y="160" class="section" text-anchor="middle">Electronics</text>
   <text x="900" y="180" class="item">Basic Math and Calculus </text>
   <text x="900" y="200" class="item">Principles of Electric/Electronics Circuits</text>
-  <text x="900" y="220" class="item">(Control Theory, Signal Processing, ...)</text>
-  <text x="900" y="240" class="item">Digital Design / Computer Architecture</text>
-  <text x="900" y="260" class="item">PCB Design: CAD (Altium, KiCad)</text>
-  <text x="900" y="275" class="item">Analog Simulations: SPICE, ...</text>
-  <text x="900" y="290" class="item">RF: Antennas, waveguides, ...</text>
+  <text x="900" y="220" class="item">RF: Antennas, waveguides, ...</text>
 
   <!-- DEBUG : HW Test Equipment -->
   <rect x="875" y="975" width="300" height="70" class="poss box" />
@@ -144,16 +153,12 @@
   <text x="900" y="1030" class="item">Logic / Protocol Analyzer</text>
   
   <!-- Prototyping -->
-  <rect class="poss box" x="875" y="450" width="300" height="120"/>
-  <text x="990" y="480" class="section" text-anchor="middle">Prototyping Skills</text>
-  <text x="900" y="510" class="item">Breadboarding/ Wire strapping</text>
-  <text x="900" y="530" class="item">Soldering: BGA, QFN, SMD, THC</text>
-  <text x="900" y="550" class="item">mechanical compliance and clearance </text>
+  <rect x="1275" y="450" width="300" height="120" class="poss box"/>
+  <text x="1390" y="480" class="section" text-anchor="middle">Prototyping Skills</text>
+  <text x="1300" y="510" class="item">Breadboarding/ Wire strapping</text>
+  <text x="1300" y="530" class="item">Soldering: BGA, QFN, SMD, THC</text>
+  <text x="1300" y="550" class="item">mechanical compliance and clearance </text>
 
-
-  <!-- FPGA -->
-  <rect class="poss box" x="875" y="590" width="300" height="50"/>
-  <text x="990" y="625" class="item" text-anchor="middle">FPGA Development</text>
 
   <!-- Soft Skills box Y=1000 -->
   <rect x="700" y="1050" width="380" height="100" fill="none" stroke="#2fbf7f" stroke-width="6" rx="12" ry="12"/>
