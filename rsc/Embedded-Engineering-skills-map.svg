@@ -26,7 +26,7 @@
 
   <!-- Center: INTERFACES & PROTOCOLS block -->
   <rect x="450" y="90" width="350" height="950" fill="none" stroke="#f0c26b" stroke-width="6" rx="18" ry="18"/>
-  <text x="500" y="110" class="section">INTERFACES and PROTOCOLS</text>
+  <text x="500" y="110" class="section">Embedded</text>
 
 
   <!-- Programming Fundamentals box -->
