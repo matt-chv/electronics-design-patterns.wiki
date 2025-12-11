@@ -18,23 +18,42 @@
 
   <!-- Left: SOFTWARE block -->
   <rect x="50" y="70" width="800" height="1000" fill="none" stroke="#86c0d6" stroke-width="6" rx="18" ry="18"/>
-  <text x="210" y="110" class="section">SOFTWARE</text>
+  <text x="210" y="90" class="section">SOFTWARE</text>
 
   <!-- Right: HARDWARE column -->
   <rect x="400" y="70" width="800" height="1000" fill="none" stroke="#f2b678" stroke-width="6" rx="18" ry="18"/>
-  <text x="990" y="110" class="section">HARDWARE</text>
+  <text x="990" y="90" class="section">HARDWARE</text>
 
   <!-- Center: INTERFACES & PROTOCOLS block -->
   <rect x="450" y="90" width="350" height="950" fill="none" stroke="#f0c26b" stroke-width="6" rx="18" ry="18"/>
-  <text x="500" y="110" class="section">Embedded</text>
+  <text x="500" y="90" class="section">Embedded</text>
 
 
-  <!-- Programming Fundamentals box -->
-  <rect class="req1 box" x="60" y="140" width="300" height="120"/>
-  <text x="210" y="170" class="section" text-anchor="middle">Programming Fundamentals</text>
+    <!-- ## Prototyping / PoC --> 
+    <!-- ### Arduino and likes -->
+  <rect x="60" y="100" width="1000" height="40" class="req1 box" />
+  <text x="600" y="110" class="section" text-anchor="middle">Prototyping</text>
+  <text x="600" y="120" class="item" text-anchor="middle">Arduino sketch, Processing, HTML, Python, Breadboarding, soldering</text>
+
+  <!-- ## Fundamentals  -->
+  <rect x="60" y="150" width="1000" height="120" class="req1 box" />
+  <text x="600" y="165" class="section" text-anchor="middle">Fundamentals</text>
+
+  <rect x="80" y="155" width="300" height="100" class="req1 box" />
+  <text x="200" y="165" class="section" text-anchor="middle">Computer Science</text>
+
   <text x="210" y="190" class="item" text-anchor="middle">Data Structures</text>
-  <text x="210" y="210" class="item" text-anchor="middle">Design Patterns</text>
-  <text x="210" y="230" class="item" text-anchor="middle">State Machines / Memory Management</text>
+  <text x="210" y="205" class="item" text-anchor="middle">Design Patterns</text>
+  <text x="210" y="220" class="item" text-anchor="middle">State Machines / Memory Management</text>
+
+  <!-- Electronics fundamentals -->
+  <rect x="875" y="155" width="300" height="100" class="req1 box" />
+  <text x="990" y="165" class="section" text-anchor="middle">Electronics</text>
+  <text x="900" y="180" class="item">Basic Math and Calculus </text>
+  <text x="900" y="200" class="item">Principles of Electric/Electronics Circuits</text>
+  <text x="900" y="220" class="item">RF: Antennas, waveguides, ...</text>
+  <text x="900" y="235" class="item">Mechatronics: mechanical compliance, cooling, ... </text>
+
 
   <!-- ## Programming Languages and Tools -->
   <rect x="60" y="300" width="1000" height="100" class="rec2 box" />
@@ -61,6 +80,7 @@
   <text x="920" y="385" class="item">PCB Fabrication: Gerber, Drills, ...</text>
   <text x="920" y="400" class="item">PCB Modelling: Thermal, Signal Integrity, ...</text>
   <text x="920" y="415" class="item">Sourcing: dual sources, dual footprints, BoM management</text>
+
 
 
   <!-- ## Operating Systems // MCU and peripherals // PCB components -->
@@ -93,17 +113,17 @@
 
 
   <!-- Wireless interfacs -->
-  <rect x="60" y="650" width="1000" height="30" class="poss box"/>
-  <text x="600" y="665" class="section" text-anchor="middle">Wireless interfaces</text>
-  <text x="600" y="680" class="item" text-anchor="middle">BT/BLE, WiFi, Sub 1GHz, Cellular (LTE, 5G, ...)</text>
+  <rect x="60" y="600" width="1000" height="100" class="poss box"/>
+  <text x="600" y="615" class="section" text-anchor="middle">Wired/Wireless interfaces</text>
+  <text x="100" y="630" class="item">Modbus/ Ethercat/ BT, BLE, WiFi, Sub 1GHz, Cellular (LTE, 5G, ...) - Intraboard (SPI, I2C, UART), vs interbaord (UART, RS485, CAN, LIN) </text>
+  
+  <text x="100" y="645" class="item" text-anchor="middle">Protocol layers</text>
+  <text x="600" y="645" class="item" text-anchor="middle">PHY/MAC layers</text>
+  <text x="600" y="660" class="item" text-anchor="middle">Tools: wireshark</text>
 
-
-  <!-- Wired & Industrial -->
-  <rect x="100" y="700" width="1000" height="50" class="poss box" />
-  <text x="600" y="715" class="section" text-anchor="middle">Wired interfaces</text>
-  <text x="60" y="730" class="item">Modbus / EtherCAT/...</text>
-  <text x="520" y="730" class="item">RS485, Ethernet, MOST, FlexRay</text>
-  <text x="920" y="730" class="item">I2C, SPI, CAN, UART, LIN</text>
+  <text x="920" y="645" class="item" text-anchor="middle">modulations</text>
+  <text x="920" y="660" class="item" text-anchor="middle">OOK, NRZ, PAM, QAM, ...</text>
+  <text x="920" y="675" class="item" text-anchor="middle">Tools: sniffer</text>
     
   <!-- Sensors Actuators -->
   <rect x="100"  y="750" width="1000" height="100" class="rec2 box"/>
@@ -138,12 +158,6 @@
  
 
 
-  <!-- Electronics fundamentals -->
-  <rect class="req1 box" x="875" y="140" width="300" height="100"/>
-  <text x="990" y="160" class="section" text-anchor="middle">Electronics</text>
-  <text x="900" y="180" class="item">Basic Math and Calculus </text>
-  <text x="900" y="200" class="item">Principles of Electric/Electronics Circuits</text>
-  <text x="900" y="220" class="item">RF: Antennas, waveguides, ...</text>
 
   <!-- DEBUG : HW Test Equipment -->
   <rect x="875" y="975" width="300" height="70" class="poss box" />
@@ -152,12 +166,6 @@
   <text x="900" y="1015" class="item">Multimeter / Oscilloscope</text>
   <text x="900" y="1030" class="item">Logic / Protocol Analyzer</text>
   
-  <!-- Prototyping -->
-  <rect x="1275" y="450" width="300" height="120" class="poss box"/>
-  <text x="1390" y="480" class="section" text-anchor="middle">Prototyping Skills</text>
-  <text x="1300" y="510" class="item">Breadboarding/ Wire strapping</text>
-  <text x="1300" y="530" class="item">Soldering: BGA, QFN, SMD, THC</text>
-  <text x="1300" y="550" class="item">mechanical compliance and clearance </text>
 
 
   <!-- Soft Skills box Y=1000 -->
