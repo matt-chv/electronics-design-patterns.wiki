@@ -17,16 +17,16 @@
   <text x="600" y="50.0" class="title">EMBEDDED SYSTEMS ENGINEERING Skills (Simplified map)</text>
 
   <!-- Left: SOFTWARE block -->
-  <rect x="0" y="75.0" width="800" height="1200" fill="none" stroke="#86c0d6" stroke-width="6" rx="18" ry="18.0"/>
-  <text x="210" y="90.0" class="section">SOFTWARE</text>
+  <rect x="0" y="75.0" width="800" height="1200" fill="none" stroke="#f0c26b" stroke-width="6" rx="18" ry="18.0"/>
+  <text x="210" y="100.0" class="section">SOFTWARE</text>
 
   <!-- Right: HARDWARE column -->
-  <rect x="400" y="75.0" width="800" height="1200" fill="none" stroke="#f2b678" stroke-width="6" rx="18" ry="18.0"/>
-  <text x="990" y="90.0" class="section">HARDWARE</text>
+  <rect x="400" y="75.0" width="800" height="1200" fill="none" stroke="#86c0d6" stroke-width="6" rx="18" ry="18.0"/>
+  <text x="990" y="100.0" class="section">HARDWARE</text>
 
-  <!-- Center: INTERFACES & PROTOCOLS block -->
-  <rect x="450" y="100.0" width="300" height="1100" fill="none" stroke="#f0c26b" stroke-width="6" rx="18" ry="18.0"/>
-  <text x="600" y="90.0" class="section" text-anchor="middle">Embedded</text>
+  <!-- Center: EMBEDDED -->
+  <rect x="450" y="120.0" width="300" height="1050" fill="none" stroke="#32b678" stroke-width="6" rx="18" ry="18.0"/>
+  <text x="600" y="100.0" class="section" text-anchor="middle">Embedded</text>
 
   <!-- ## Fundamentals -->
   <rect x="60" y="150.0" width="1000" height="100" class="req1 box" />
@@ -48,7 +48,7 @@
   <rect x="875" y="180.0" width="300" height="100" class="req1 box" />
   <text x="990" y="195.0" class="section_e" text-anchor="middle">Electronics</text>
   <text x="900" y="220.0" class="item">Calculus </text>
-  <text x="900" y="235.0" class="item">Principles of Electric/Electronics Circuits</text>
+  <text x="900" y="235.0" class="item">Passive (R, L, C) and Active components (amplifiers, transistors)</text>
   <text x="900" y="250.0" class="item">RF: Antennas, waveguides, ...</text>
   <text x="900" y="265.0" class="item">Mechatronics: mechanical compliance, cooling, ... </text>
 
@@ -101,10 +101,13 @@
   <!-- ### Rest of board -->
   <rect x="860"  y="470.0" width="320" height="100" class="rec2a box" />
   <text x="1000" y="485.0" class="section" text-anchor="middle">Rest of board</text>
-  <text x="920"  y="500.0" class="item">Power Management and protections (PMIC, OVP, UVLO, BMS, ...)</text>
+  <text x="920"  y="500.0" class="item">Power Management and protections (PMIC, LDO, DCDC, OVP, UVLO, BMS, ...)</text>
   <text x="920"  y="515.0" class="item">Signal Chain (DAC, ADC, signal switches)</text>
   <text x="920"  y="530.0" class="item">HMI, touchscreen, GPIO extender, ...</text>
-  <text x="920"  y="545.0" class="item">transceivers</text>
+  <text x="920"  y="545.0" class="item">transceivers IC (CAN, ETH, RS485, ...)</text>
+  <text x="920"  y="560.0" class="item">power sequencing</text>
+  <text x="920"  y="575.0" class="item">pin strap configuration, serial port config, ...</text>
+
 
   <!-- ## Wired/Wireless interfacs -->
   <rect x="60" y="600.0" width="1000" height="100" class="poss box"/>
