@@ -34,9 +34,11 @@
 
   <rect x="80" y="180.0" width="300" height="100" class="req1 box" />
   <text x="200" y="195.0" class="section_e" text-anchor="middle">Computer Science</text>
-  <text x="100" y="220.0" class="item" >Topology, tree, graphs</text>
-  <text x="100" y="235.0" class="item" >Data Structures, Design Patterns</text>
-  <text x="100" y="250.0" class="item" >State Machines / Memory Management</text>
+  <text x="100" y="220.0" class="item" >Searching, Sorting, Indexing algos</text>
+  <text x="100" y="235.0" class="item" >Topology, tree and graphs</text>
+  <text x="100" y="250.0" class="item" >Data Structures, Design Patterns</text>
+  <text x="100" y="265.0" class="item" >State Machines / Memory Management</text>
+  <text x="100" y="280.0" class="item" >Time Complexity O(n)...</text>
 
     <!-- Prototyping -->
   <rect x="460" y="180.0" width="300" height="100" class="req1 box" />
